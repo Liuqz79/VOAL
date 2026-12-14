@@ -1,6 +1,6 @@
 # VOAL
 
-**VOAL** (Visual Observability-Aware Localization) is a sequential cross-view geo-localization framework designed for robust UAV positioning in GNSS-denied environments.
+**VOAL** is a sequential cross-view geo-localization framework designed for robust UAV positioning in GNSS-denied environments.
 
 ## Citation
 
