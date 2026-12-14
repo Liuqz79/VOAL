@@ -2,9 +2,11 @@
 
 **VOAL** is a sequential cross-view geo-localization framework designed for robust UAV positioning in GNSS-denied environments.
 
-## Project Resources
+## Dataset
 
-- [Google Drive – Project Files](https://drive.google.com/file/d/1RjEPCgB1Aya7mf4tw4MOlTYDJJSyF6tc/view?usp=drive_link)
+The **HEBUT-Vedio** dataset is available at the following link:
+
+- [Download HEBUT-Vedio Dataset (Google Drive)](https://drive.google.com/file/d/1RjEPCgB1Aya7mf4tw4MOlTYDJJSyF6tc/view?usp=drive_link)
 
 ## Acknowledgements
 
